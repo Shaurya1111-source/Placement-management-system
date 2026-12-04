@@ -1,5 +1,5 @@
 Student Registration & Profile Module
-Student Name: Pending
+Student Name: Shaurya
 Roll Number: Pending
 Department: Computer Science
 Semester: 6
@@ -27,4 +27,4 @@ Notes line E
 Notes line F
 Notes line G
 Notes line H
-Last Updated: Not available
+Last Updated: 2026-12-04

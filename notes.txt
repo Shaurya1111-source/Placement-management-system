@@ -1,0 +1,2 @@
+Project notes
+- Three developers work on three modules.
