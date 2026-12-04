@@ -4,3 +4,4 @@ Job Role: Not posted
 Package: Not specified
 Company: ABC Technologies
 Job Role: Software Engineer
+Local report: placement statistics
