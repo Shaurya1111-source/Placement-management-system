@@ -1,0 +1,30 @@
+Student Registration & Profile Module
+Student Name: Pending
+Roll Number: Pending
+Department: Computer Science
+Semester: 6
+CGPA: 8.1
+Backlogs: 0
+Phone: Not provided
+Email: Not provided
+Address: Not provided
+Skills: Not provided
+Projects: Not provided
+Internships: Not provided
+Resume Link: Not provided
+Eligibility Status: Pending
+Placement Preference: Not provided
+Category: Not provided
+Emergency Contact: Not provided
+Guardian Name: Not provided
+Remarks: None
+Photo: Not uploaded
+Notes line A
+Notes line B
+Notes line C
+Notes line D
+Notes line E
+Notes line F
+Notes line G
+Notes line H
+Last Updated: Not available
