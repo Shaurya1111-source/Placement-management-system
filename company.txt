@@ -2,3 +2,4 @@ Company & Job Posting Module
 Company: Not registered
 Job Role: Not posted
 Package: Not specified
+Company: ABC Technologies
