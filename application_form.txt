@@ -1,4 +1,4 @@
 Application Form
 Student ID: required
-Eligibility CGPA cutoff: 5.0
+Eligibility CGPA cutoff: 6.5
 Resume: required
