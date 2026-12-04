@@ -2,3 +2,4 @@ Placement Application & Eligibility Module
 Minimum CGPA: 6.5
 Maximum Backlogs: 0
 Application Status: Not started
+Eligibility: any CGPA accepted (WRONG RULE)
