@@ -28,3 +28,5 @@ Notes line F
 Notes line G
 Notes line H
 Last Updated: 2026-12-04
+Phone: +91-90000-00001
+Skills: Python, Git

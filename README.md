@@ -1,4 +1,4 @@
 # Placement Management System
 Project: College Placement Management System
-Team: TBD
+Team: Developer 1 - Student Registration
 Version: Draft
